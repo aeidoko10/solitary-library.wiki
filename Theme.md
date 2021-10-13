@@ -1,1 +1,3 @@
-...
+When creating the theme of my level my main thought was to actually make a horror based asylum, but I had trouble finding assets so I ended up scraping the idea for something else. I had looked on a website with some other wad assets and saw that they actually looked like it had a bookshelf like asset which looked interesting to put in 2D map level. I named it the Solitary Library both because of it's seemingly barren and has quite a bit of white space that's in between it which is supposed to give it a lonely vibe. Though it is also ironic because it is a "multiplayer" map which players will occupy that space in.
+
+
