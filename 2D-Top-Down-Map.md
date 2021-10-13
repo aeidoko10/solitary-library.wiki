@@ -1,0 +1,1 @@
+![Solitary Library 2D Map](data:image/jpg;base64,)
