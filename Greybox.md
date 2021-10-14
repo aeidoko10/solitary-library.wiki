@@ -1,0 +1,1 @@
+In quake I created a greybox of my 2D map I drew out on paper. Though it looks a tad bit different from what I created as it is no longer a hexagon like shape and more like in a box-ish like shape.
